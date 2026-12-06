@@ -3,11 +3,7 @@ syntax = "proto3";
 package user;
 option go_package="./user";
 
-message Request {
-  string ping = 1;
-}
-
-message Response {
+message HealthResponse {
   string pong = 1;
 }
 
@@ -29,7 +25,7 @@ message InfoRes {
   string descript = 2;
 }
 service User {
-  rpc Ping(Request) returns(Response);
+  rpc Health() returns(Response);
   rpc Login(LoginReq) returns(LoginRes);
   rpc Info(InfoReq) returns(InfoRes);
 }

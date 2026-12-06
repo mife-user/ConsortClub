@@ -7,6 +7,6 @@ CREATE TABLE `user` (
     `msg` VARCHAR(32),
     `sex` INT,
     PRIMARY KEY (`id`),
-    INDEX `index_name` (`name`)
+    Index `id_index` (`id`),
 );
 

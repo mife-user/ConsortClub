@@ -36,7 +36,7 @@ service admin {
 	@handler Login
 	post /login (LoginReq) returns (LoginRes)
 
-	@handler Ping
+	@handler Health
 	get /:id (Healthreq) returns (Healthres)
 }
 
